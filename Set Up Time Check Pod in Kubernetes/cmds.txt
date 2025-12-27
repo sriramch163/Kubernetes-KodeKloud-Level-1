@@ -1,0 +1,7 @@
+kubectl create namespace nautilus
+vi time-config.yaml
+kubectl apply -f time-config.yaml
+vi time-check-pod.yaml
+kubectl apply -f time-check-pod.yaml
+kubectl get pod time-check -n nautilus
+kubectl get configmap time-config -n nautilus
