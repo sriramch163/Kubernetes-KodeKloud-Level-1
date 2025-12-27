@@ -1,0 +1,3 @@
+vi nginx-replicaset.yaml
+kubectl apply -f nginx-replicaset.yaml
+kubectl get rs nginx-replicaset
