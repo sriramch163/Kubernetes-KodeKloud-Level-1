@@ -1,0 +1,16 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: countdown-datacenter
+spec:
+  template:
+    metadata:
+      name: countdown-datacenter
+    spec:
+      restartPolicy: Never
+      containers:
+      - name: container-countdown-datacenter
+        image: ubuntu:latest
+        command:
+        - sleep
+        - "5"

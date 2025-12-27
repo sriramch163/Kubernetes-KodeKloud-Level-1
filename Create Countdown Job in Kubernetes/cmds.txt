@@ -1,0 +1,4 @@
+vi countdown-datacenter-job.yaml
+kubectl apply -f countdown-datacenter-job.yaml
+kubectl get jobs countdown-datacenter
+kubectl get pods
