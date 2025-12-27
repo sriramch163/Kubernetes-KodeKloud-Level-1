@@ -1,0 +1,12 @@
+kubectl get pods
+kubectl get cm
+kubectl describe cm nginx-config
+kubectl describe pod nginx-phpfpm
+kubectl edit pod nginx-phpfpm
+kubectl replace --force -f /tmp/kubectl-edit-*.yaml
+kubectl get pods
+ls
+kubectl cp index.php nginx-phpfpm:/index.php -c nginx-container
+kubectl exec -it nginx-phpfpm -c nginx-container -- /bin/bash
+cp /index.php /var/www/html/
+ls -l /var/www/html
