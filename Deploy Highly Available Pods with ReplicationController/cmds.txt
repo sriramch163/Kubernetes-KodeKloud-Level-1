@@ -1,0 +1,4 @@
+vi httpd-rc.yaml
+kubectl apply -f httpd-rc.yaml
+kubectl get rc httpd-replicationcontroller
+kubectl get pods -l app=httpd_app
