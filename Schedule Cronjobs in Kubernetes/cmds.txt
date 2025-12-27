@@ -1,0 +1,3 @@
+vi xfusion-cronjob.yaml
+kubectl apply -f xfusion-cronjob.yaml
+kubectl get cronjob xfusion
