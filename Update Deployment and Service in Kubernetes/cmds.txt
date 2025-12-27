@@ -1,0 +1,6 @@
+kubectl edit service nginx-service
+kubectl scale deployment nginx-deployment --replicas=5
+kubectl set image deployment/nginx-deployment nginx=nginx:latest
+kubectl get pods
+kubectl describe pod nginx-deployment-58cf54c7f6-clz5g
+kubectl set image deployment/nginx-deployment nginx-container=nginx:latest
