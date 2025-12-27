@@ -1,0 +1,3 @@
+vi pod-httpd.yaml
+kubectl apply -f pod-httpd.yaml
+kubectl get pods
