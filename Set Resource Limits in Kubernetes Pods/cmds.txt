@@ -1,0 +1,2 @@
+vi pod.yaml
+kubectl create -f pod.yaml
