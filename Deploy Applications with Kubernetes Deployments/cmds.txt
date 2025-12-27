@@ -1,0 +1,2 @@
+kubectl create deployment httpd --image=httpd:latest
+kubectl get pods
