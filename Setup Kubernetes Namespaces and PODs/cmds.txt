@@ -1,0 +1,4 @@
+kubectl create ns dev
+kubectl run dev-nignx-pod --image=nginx:latest -n dev
+kubectl get ns
+kubectl -n dev get pods
