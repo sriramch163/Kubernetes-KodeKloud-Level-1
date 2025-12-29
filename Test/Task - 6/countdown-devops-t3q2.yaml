@@ -1,0 +1,16 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: countdown-devops-t3q2
+spec:
+  template:
+    metadata:
+      name: countdown-devops-t3q2
+    spec:
+      restartPolicy: Never
+      containers:
+      - name: container-countdown-devops-t3q2
+        image: debian:latest
+        command:
+        - sleep
+        - "5"

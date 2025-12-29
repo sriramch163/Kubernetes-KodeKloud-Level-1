@@ -1,0 +1,8 @@
+kubectl get deployment python-deployment-devops-t4q4
+kubectl get service python-service-devops-t4q4
+kubectl get pods
+kubectl edit pod python-deployment-devops-t4q4-5d7b68fd4c-qtxgd
+kubectl rollout status deployment python-deployment-devops-t4q4
+kubectl get pods
+kubectl edit service python-service-devops-t4q4
+kubectl get pods

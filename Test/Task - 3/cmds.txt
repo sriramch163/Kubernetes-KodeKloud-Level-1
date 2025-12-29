@@ -1,0 +1,4 @@
+kubectl get deploy
+kubectl edit deployment green-app-t2q6
+kubectl rollout status deployment green-app-t2q6
+kubectl get pods

@@ -1,0 +1,7 @@
+kubectl get deploy
+kubectl get pods
+kubectl describe pod redis-deployment-t4q2-74f4d9b798-g9gpf
+kubectl get configmap
+kubectl edit deployment redis-deployment-t4q2
+kubectl rollout status deployment redis-deployment-t4q2
+kubectl get pods

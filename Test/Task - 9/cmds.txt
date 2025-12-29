@@ -1,0 +1,2 @@
+kubectl get svc
+kubectl edit service service-t5q4

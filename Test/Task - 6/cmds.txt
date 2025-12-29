@@ -1,0 +1,3 @@
+vi countdown-devops-t3q2.yaml
+kubectl apply -f countdown-devops-t3q2.yaml
+kubectl get jobs

@@ -1,0 +1,3 @@
+vi httpd-pod-t3q6.yaml
+kubectl apply -f httpd-pod-t3q6.yaml
+kubectl get pods

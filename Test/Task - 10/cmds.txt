@@ -1,0 +1,3 @@
+kubectl get service service-t5q6
+kubectl edit service service-t5q6
+kubectl get service service-t5q6 --show-labels

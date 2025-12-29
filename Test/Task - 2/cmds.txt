@@ -1,0 +1,2 @@
+kubectl run httpd-test-t1q4 --image=httpd:alpine3.19 --labels=app=httpd
+kubectl get pods

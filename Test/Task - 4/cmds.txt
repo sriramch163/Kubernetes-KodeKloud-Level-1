@@ -1,0 +1,2 @@
+kubectl create deployment httpd-t2q1 --image=httpd:latest
+kubectl get deploy

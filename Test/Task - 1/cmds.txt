@@ -1,0 +1,4 @@
+kubectl get pod httpd-app-t1q3
+kubectl get pod httpd-app-t1q3 -o wide
+kubectl cp /home/thor/welcome.txt httpd-app-t1q3:/opt/welcome.txt
+kubectl exec httpd-app-t1q3 -- ls /opt
