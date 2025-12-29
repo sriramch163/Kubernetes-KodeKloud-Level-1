@@ -30,7 +30,10 @@ This collection covers essential Kubernetes concepts and operations, progressing
 - **Schedule Cronjobs in Kubernetes**: Periodic task execution
 - **Create Countdown Job in Kubernetes**: One-time batch job execution
 
-### 🔧 **Troubleshooting and Problem Resolution**
+### 🎯 **Certification Test**
+- **Test**: 10 certification tasks for KodeKloud Kubernetes Level 1 Certificate
+
+### 🔧 **Troubleshooting and Problem Resolution****
 - **Resolve Pod Deployment Issue**: Multi-container pod debugging
 - **Resolve VolumeMounts Issue in Kubernetes**: Volume configuration troubleshooting
 
@@ -113,6 +116,18 @@ Kubernetes - KodeKloud/
 │   ├── Task/
 │   ├── cmds.txt
 │   └── README.md
+├── Test/
+│   ├── Task - 1/
+│   ├── Task - 2/
+│   ├── Task - 3/
+│   ├── Task - 4/
+│   ├── Task - 5/
+│   ├── Task - 6/
+│   ├── Task - 7/
+│   ├── Task - 8/
+│   ├── Task - 9/
+│   ├── Task - 10/
+│   └── README.md
 ├── Update Deployment and Service in Kubernetes/
 │   ├── Commands/
 │   ├── Task/
@@ -188,10 +203,10 @@ Kubernetes - KodeKloud/
 - **Key Skills**: Legacy controllers, replica management, migration concepts
 - **Files**: `httpd-rc.yaml`, controller comparisons
 
-### 14. Resolve VolumeMounts Issue in Kubernetes
-**Objective**: Fix broken Nginx + PHP-FPM setup with ConfigMap and volume mount issues.
-- **Key Skills**: Volume troubleshooting, multi-container debugging, file operations
-- **Files**: Troubleshooting sequences, configuration fixes
+### 15. Test - Certification Tasks
+**Objective**: Complete 10 certification test tasks to earn KodeKloud Kubernetes Level 1 Certificate.
+- **Key Skills**: Comprehensive Kubernetes operations, troubleshooting, configuration management
+- **Files**: 10 individual test tasks with commands and verification
 
 ## Key Learning Outcomes
 
